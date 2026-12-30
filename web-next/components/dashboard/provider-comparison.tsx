@@ -1,4 +1,3 @@
-import { Card } from "@/components/ui/card";
 import { cn } from "@/lib/utils";
 import { PROVIDER_META } from "@/lib/provider";
 import { confidenceLabel } from "@/lib/confidence";
