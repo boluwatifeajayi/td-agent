@@ -30,13 +30,6 @@ TD Agent analyses a git repository's commit history by sending source-code snaps
 
 ---
 
-## Demo
-
-![Dashboard screenshot](docs/screenshot-dashboard.png)
-<!-- Replace with an actual screenshot once the dashboard is running -->
-
----
-
 ## Requirements
 
 - Python 3.10+
